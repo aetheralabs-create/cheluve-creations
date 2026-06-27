@@ -87,13 +87,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:site", content: "@Lovable" },
       { name: "twitter:title", content: "CheluveCreations" },
       { name: "twitter:description", content: "Cheluve Creations offers elegant, handcrafted ornament collections that blend tradition and style, creating timeless pieces for every occasion." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/a903cb35-41d8-4164-b136-e284fa7a057c/id-preview-fb0c4038--3b412ef7-75a2-447c-bdca-64e4b7151faa.lovable.app-1780755403647.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/a903cb35-41d8-4164-b136-e284fa7a057c/id-preview-fb0c4038--3b412ef7-75a2-447c-bdca-64e4b7151faa.lovable.app-1780755403647.png" },
+      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/4KdeDQhIB4aXKlPyZWaZq8f6Qxp2/social-images/social-1782560392980-logo_2.webp" },
+      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/4KdeDQhIB4aXKlPyZWaZq8f6Qxp2/social-images/social-1782560392980-logo_2.webp" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.ico", sizes: "any" },
-      { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
