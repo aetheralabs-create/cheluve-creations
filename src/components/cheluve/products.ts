@@ -1,4 +1,5 @@
 import sriLakshmiHeritageHaramSet from "@/assets/products/sri-lakshmi-heritage-haram-set.jpeg.asset.json";
+import emeraldKasuHeritageNecklaceSet from "@/assets/products/emerald-kasu-heritage-necklace-set.jpeg.asset.json";
 
 export type Product = {
   id: string;
@@ -13,6 +14,12 @@ export const products: Product[] = [
     name: "Sri Lakshmi Heritage Haram Set",
     price: 700,
     image: sriLakshmiHeritageHaramSet.url,
+  },
+  {
+    id: "emerald-kasu-heritage-necklace-set",
+    name: "Emerald Kasu Heritage Necklace Set",
+    price: 800,
+    image: emeraldKasuHeritageNecklaceSet.url,
   },
 ];
 
