@@ -189,9 +189,41 @@ export function Collections() {
             </Reveal>
           ))}
         </div>
+
+        {/* ===== Product Grid ===== */}
+        <div className="mt-24">
+          <Reveal className="text-center">
+            <Eyebrow>Featured Pieces</Eyebrow>
+            <h3 className="mt-6 font-display text-[clamp(1.8rem,3.6vw,3rem)] leading-tight">
+              Our <span className="italic gold-gradient-text">Curated</span> Products
+            </h3>
+          </Reveal>
+
+          <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+            {products.map((p, i) => (
+              <Reveal key={p.id} delay={(i % 4) * 0.06}>
+                <article className="group bg-card border border-border hover:border-[color:var(--gold)]/60 overflow-hidden transition-all duration-700 hover:-translate-y-1.5 hover:shadow-[0_30px_60px_-25px_rgba(184,134,11,0.35)]">
+                  <div className="relative aspect-[4/5] overflow-hidden bg-[color:var(--ivory)]">
+                    <img
+                      src={p.image}
+                      alt={p.name}
+                      loading="lazy"
+                      className="w-full h-full object-cover transition-transform duration-[1400ms] group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="p-5 text-center">
+                    <h4 className="font-display text-lg text-foreground leading-snug">{p.name}</h4>
+                    <p className="mt-2 text-base text-royal tracking-wide">{formatPrice(p.price)}</p>
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );
+
 }
 
 /* ===== RENTAL ===== */
