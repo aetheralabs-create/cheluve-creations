@@ -22,6 +22,12 @@ export const products: Product[] = [
     price: 800,
     image: emeraldKasuHeritageNecklaceSet.url,
   },
+  {
+    id: "ruby-royale-choker-set",
+    name: "Ruby Royale Choker Set",
+    price: 500,
+    image: rubyRoyaleChokerSet.url,
+  },
 ];
 
 export const formatPrice = (n: number) =>
