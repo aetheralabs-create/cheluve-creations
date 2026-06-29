@@ -36,6 +36,12 @@ export const products: Product[] = [
     price: 500,
     image: pinkLotusKasuNecklaceSet.url,
   },
+  {
+    id: "mayura-pearl-jhumka-earrings",
+    name: "Mayura Pearl Jhumka Earrings",
+    price: 650,
+    image: mayuraPearlJhumkaEarrings.url,
+  },
 ];
 
 export const formatPrice = (n: number) =>
