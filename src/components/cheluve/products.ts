@@ -50,6 +50,12 @@ export const products: Product[] = [
     price: 500,
     image: peacockPearlHeritageJhumkas.url,
   },
+  {
+    id: "mahalakshmi-royal-bridal-haram-set",
+    name: "Mahalakshmi Royal Bridal Haram Set",
+    price: 1500,
+    image: mahalakshmiRoyalBridalHaramSet.url,
+  },
 ];
 
 export const formatPrice = (n: number) =>
