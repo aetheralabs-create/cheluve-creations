@@ -1,6 +1,7 @@
 import sriLakshmiHeritageHaramSet from "@/assets/products/sri-lakshmi-heritage-haram-set.jpeg.asset.json";
 import emeraldKasuHeritageNecklaceSet from "@/assets/products/emerald-kasu-heritage-necklace-set.jpeg.asset.json";
 import rubyRoyaleChokerSet from "@/assets/products/ruby-royale-choker-set.jpeg.asset.json";
+import pinkLotusKasuNecklaceSet from "@/assets/products/pink-lotus-kasu-necklace-set.jpeg.asset.json";
 
 export type Product = {
   id: string;
@@ -27,6 +28,12 @@ export const products: Product[] = [
     name: "Ruby Royale Choker Set",
     price: 500,
     image: rubyRoyaleChokerSet.url,
+  },
+  {
+    id: "pink-lotus-kasu-necklace-set",
+    name: "Pink Lotus Kasu Necklace Set",
+    price: 500,
+    image: pinkLotusKasuNecklaceSet.url,
   },
 ];
 
