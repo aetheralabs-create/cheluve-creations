@@ -3,6 +3,7 @@ import emeraldKasuHeritageNecklaceSet from "@/assets/products/emerald-kasu-herit
 import rubyRoyaleChokerSet from "@/assets/products/ruby-royale-choker-set.jpeg.asset.json";
 import pinkLotusKasuNecklaceSet from "@/assets/products/pink-lotus-kasu-necklace-set.jpeg.asset.json";
 import mayuraPearlJhumkaEarrings from "@/assets/products/mayura-pearl-jhumka-earrings.jpeg.asset.json";
+import peacockPearlHeritageJhumkas from "@/assets/products/peacock-pearl-heritage-jhumkas.jpeg.asset.json";
 
 export type Product = {
   id: string;
