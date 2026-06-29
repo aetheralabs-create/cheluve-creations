@@ -29,6 +29,12 @@ export const products: Product[] = [
     price: 500,
     image: rubyRoyaleChokerSet.url,
   },
+  {
+    id: "pink-lotus-kasu-necklace-set",
+    name: "Pink Lotus Kasu Necklace Set",
+    price: 500,
+    image: pinkLotusKasuNecklaceSet.url,
+  },
 ];
 
 export const formatPrice = (n: number) =>
