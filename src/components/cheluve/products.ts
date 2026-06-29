@@ -1,5 +1,6 @@
 import sriLakshmiHeritageHaramSet from "@/assets/products/sri-lakshmi-heritage-haram-set.jpeg.asset.json";
 import emeraldKasuHeritageNecklaceSet from "@/assets/products/emerald-kasu-heritage-necklace-set.jpeg.asset.json";
+import rubyRoyaleChokerSet from "@/assets/products/ruby-royale-choker-set.jpeg.asset.json";
 
 export type Product = {
   id: string;
