@@ -4,6 +4,7 @@ import rubyRoyaleChokerSet from "@/assets/products/ruby-royale-choker-set.jpeg.a
 import pinkLotusKasuNecklaceSet from "@/assets/products/pink-lotus-kasu-necklace-set.jpeg.asset.json";
 import mayuraPearlJhumkaEarrings from "@/assets/products/mayura-pearl-jhumka-earrings.jpeg.asset.json";
 import peacockPearlHeritageJhumkas from "@/assets/products/peacock-pearl-heritage-jhumkas.jpeg.asset.json";
+import mahalakshmiRoyalBridalHaramSet from "@/assets/products/mahalakshmi-royal-bridal-haram-set.jpeg.asset.json";
 
 export type Product = {
   id: string;
