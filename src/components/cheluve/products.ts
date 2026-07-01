@@ -5,6 +5,7 @@ import pinkLotusKasuNecklaceSet from "@/assets/products/pink-lotus-kasu-necklace
 import mayuraPearlJhumkaEarrings from "@/assets/products/mayura-pearl-jhumka-earrings.jpeg.asset.json";
 import peacockPearlHeritageJhumkas from "@/assets/products/peacock-pearl-heritage-jhumkas.jpeg.asset.json";
 import mahalakshmiRoyalBridalHaramSet from "@/assets/products/mahalakshmi-royal-bridal-haram-set.jpeg.asset.json";
+import emeraldPaisleyEleganceSet from "@/assets/products/emerald-paisley-elegance-set.jpeg.asset.json";
 
 export type Product = {
   id: string;
@@ -55,6 +56,12 @@ export const products: Product[] = [
     name: "Mahalakshmi Royal Bridal Haram Set",
     price: 1500,
     image: mahalakshmiRoyalBridalHaramSet.url,
+  },
+  {
+    id: "emerald-paisley-elegance-set",
+    name: "Emerald Paisley Elegance Set",
+    price: 500,
+    image: emeraldPaisleyEleganceSet.url,
   },
 ];
 
