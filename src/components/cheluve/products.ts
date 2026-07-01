@@ -57,6 +57,12 @@ export const products: Product[] = [
     price: 1500,
     image: mahalakshmiRoyalBridalHaramSet.url,
   },
+  {
+    id: "emerald-paisley-elegance-set",
+    name: "Emerald Paisley Elegance Set",
+    price: 500,
+    image: emeraldPaisleyEleganceSet.url,
+  },
 ];
 
 export const formatPrice = (n: number) =>
