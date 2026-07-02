@@ -149,11 +149,11 @@ function LotusSVG() {
 export function Collections() {
   const items = [
     { title: "Antique Necklaces", desc: "Heirloom-grade temple necklaces in classic gold tones.", img: allJewelry[1] },
-    { title: "Temple Jewelry", desc: "Divine craftsmanship inspired by South Indian temples.", img: allJewelry[2] },
-    { title: "Bridal Sets", desc: "Complete antique bridal sets for the modern Cheluve.", img: allJewelry[3] },
-    { title: "Antique Earrings", desc: "Statement jhumkas, chandbalis & ear ornaments.", img: allJewelry[4] },
-    { title: "Bangles & Bracelets", desc: "Intricate kada, bangles & ornamental bracelets.", img: allJewelry[6] },
-    { title: "Wedding Collections", desc: "Curated sets crafted for cherished ceremonies.", img: allJewelry[7] },
+    { title: "Temple Jewelry", desc: "Divine craftsmanship inspired by South Indian temples.", img: allJewelry[9] },
+    { title: "Bridal Sets", desc: "Complete antique bridal sets for the modern Cheluve.", img: allJewelry[8] },
+    { title: "Antique Earrings", desc: "Statement jhumkas, chandbalis & ear ornaments.", img: allJewelry[3] },
+    { title: "Bangles & Bracelets", desc: "Intricate kada, bangles & ornamental bracelets.", img: allJewelry[15] },
+    { title: "Wedding Collections", desc: "Curated sets crafted for cherished ceremonies.", img: allJewelry[4] },
   ];
   return (
     <section id="collections" className="relative py-28 bg-[color:var(--ivory)]">
