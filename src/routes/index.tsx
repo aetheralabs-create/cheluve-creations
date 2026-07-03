@@ -21,10 +21,17 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
-  const [loading, setLoading] = useState(true);
+  // If the URL already targets an in-page anchor (e.g. #contact coming from
+  // the standalone collections page), skip the splash entirely and let the
+  // browser scroll to that section immediately.
+  const initialHash =
+    typeof window !== "undefined" ? window.location.hash : "";
+  const skipSplash = initialHash === "#contact";
+  const [loading, setLoading] = useState(!skipSplash);
 
   // Lock scroll while splash is up, and ensure we always start at the Hero
-  // (not at any hash like #contact left in the URL).
+  // (not at any hash like #contact left in the URL) — unless we intentionally
+  // arrived at an anchor, in which case we honor it.
   useEffect(() => {
     if (typeof window === "undefined") return;
     if (loading) {
@@ -38,11 +45,19 @@ function Index() {
       return () => {
         document.body.style.overflow = prevOverflow;
       };
+    } else if (skipSplash && window.location.hash) {
+      // Scroll to the requested anchor once mounted
+      const id = window.location.hash.slice(1);
+      requestAnimationFrame(() => {
+        const el = document.getElementById(id);
+        if (el) el.scrollIntoView({ behavior: "auto", block: "start" });
+      });
     } else {
       // Force top after splash exits
       window.scrollTo({ top: 0, left: 0, behavior: "auto" });
     }
-  }, [loading]);
+  }, [loading, skipSplash]);
+
 
   return (
     <div className="relative">
