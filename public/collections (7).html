@@ -569,7 +569,7 @@ function renderGrid(){
   });
 
   grid.innerHTML = filtered.map((p, i) => `
-    <article class="card" style="animation-delay:${Math.min(i,12) * 0.05}s">
+    <a href="/#contact" class="card" style="animation-delay:${Math.min(i,12) * 0.05}s; text-decoration:none; color:inherit; display:block;" aria-label="Enquire about ${p.name}">
       <div class="card-image">
         ${p.image
           ? `<img src="${p.image}" alt="${p.name}" loading="lazy">`
@@ -580,7 +580,7 @@ function renderGrid(){
         <h3>${p.name}</h3>
         <span class="price">${p.price}</span>
       </div>
-    </article>
+    </a>
   `).join('');
 
   emptyState.style.display = filtered.length === 0 ? 'block' : 'none';
