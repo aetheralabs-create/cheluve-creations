@@ -195,7 +195,7 @@ export function Collections() {
         </div>
 
         {/* ===== Product Grid ===== */}
-        <div className="mt-24">
+        <div className="mt-24" id="collections-grid">
           <Reveal className="text-center">
             <Eyebrow>Featured Pieces</Eyebrow>
             <h3 className="mt-6 font-display text-[clamp(1.8rem,3.6vw,3rem)] leading-tight">
@@ -204,24 +204,44 @@ export function Collections() {
           </Reveal>
 
           <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
-            {products.map((p, i) => (
-              <Reveal key={p.id} delay={(i % 4) * 0.06}>
-                <article className="group bg-card border border-border hover:border-[color:var(--gold)]/60 overflow-hidden transition-all duration-700 hover:-translate-y-1.5 hover:shadow-[0_30px_60px_-25px_rgba(184,134,11,0.35)]">
+            {products.map((p, i) => {
+              const handleClick = (e: React.MouseEvent) => {
+                e.preventDefault();
+                const el = document.getElementById("contact");
+                if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+                try {
+                  window.dispatchEvent(new CustomEvent("cheluve:enquire", { detail: { product: p.name } }));
+                } catch {}
+                if (history.replaceState) history.replaceState(null, "", "#contact");
+              };
+              return (
+                <motion.a
+                  key={p.id}
+                  href="#contact"
+                  onClick={handleClick}
+                  data-product={p.name}
+                  initial={{ opacity: 0, x: -60 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true, margin: "-60px" }}
+                  transition={{ duration: 0.7, delay: (i % 4) * 0.08, ease: [0.22, 1, 0.36, 1] }}
+                  className="group block bg-card border border-border hover:border-[color:var(--gold)]/60 overflow-hidden transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_30px_60px_-25px_rgba(184,134,11,0.4)] will-change-transform"
+                >
                   <div className="relative aspect-[4/5] overflow-hidden bg-[color:var(--ivory)]">
                     <img
                       src={p.image}
                       alt={p.name}
                       loading="lazy"
-                      className="w-full h-full object-cover transition-transform duration-[1400ms] group-hover:scale-105"
+                      decoding="async"
+                      className="w-full h-full object-cover transition-transform duration-[1200ms] group-hover:scale-110"
                     />
                   </div>
                   <div className="p-5 text-center">
                     <h4 className="font-display text-lg text-foreground leading-snug">{p.name}</h4>
                     <p className="mt-2 text-base text-royal tracking-wide">{formatPrice(p.price)}</p>
                   </div>
-                </article>
-              </Reveal>
-            ))}
+                </motion.a>
+              );
+            })}
           </div>
         </div>
       </div>
