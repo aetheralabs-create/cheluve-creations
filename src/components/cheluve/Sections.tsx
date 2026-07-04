@@ -171,9 +171,9 @@ export function Collections() {
         <div className="mt-16 grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {items.map((it, i) => (
             <Reveal key={it.title} delay={(i % 3) * 0.08}>
-              <a href="/collections (7).html" className="block group relative bg-card overflow-hidden border border-border hover:border-[color:var(--gold)]/60 transition-all duration-700 hover:-translate-y-2 hover:shadow-[0_30px_60px_-25px_rgba(184,134,11,0.35)]">
+              <a href="#collections-grid" className="block group relative bg-card overflow-hidden border border-border hover:border-[color:var(--gold)]/60 transition-all duration-700 hover:-translate-y-2 hover:shadow-[0_30px_60px_-25px_rgba(184,134,11,0.35)]">
                 <div className="relative aspect-[4/5] overflow-hidden">
-                  <img src={it.img} alt={it.title} className="w-full h-full object-cover transition-transform duration-[1400ms] group-hover:scale-110" />
+                  <img src={it.img} alt={it.title} loading="lazy" className="w-full h-full object-cover transition-transform duration-[1400ms] group-hover:scale-110" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/0 to-black/0 opacity-80 group-hover:opacity-60 transition-opacity" />
                   <div className="absolute top-4 left-4 px-3 py-1 text-[9px] tracking-[0.3em] uppercase bg-ivory/85 text-royal backdrop-blur-sm">Cheluve</div>
                 </div>
