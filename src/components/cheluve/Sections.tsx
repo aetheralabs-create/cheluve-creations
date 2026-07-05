@@ -220,10 +220,10 @@ export function Collections() {
                   href="#contact"
                   onClick={handleClick}
                   data-product={p.name}
-                  initial={{ opacity: 0, x: -60 }}
-                  whileInView={{ opacity: 1, x: 0 }}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: "-60px" }}
-                  transition={{ duration: 0.7, delay: (i % 4) * 0.08, ease: [0.22, 1, 0.36, 1] }}
+                  transition={{ duration: 0.5, delay: (i % 4) * 0.06, ease: "easeOut" }}
                   className="group block bg-card border border-border hover:border-[color:var(--gold)]/60 overflow-hidden transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_30px_60px_-25px_rgba(184,134,11,0.4)] will-change-transform"
                 >
                   <div className="relative aspect-[4/5] overflow-hidden bg-[color:var(--ivory)]">
